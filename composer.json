@@ -1,0 +1,51 @@
+{
+    "name": "gordeevpro/filament-activity-log",
+    "description": "Human-readable audit log for Filament 5 with Old-to-New diff tables, Eloquent model trait, auth event tracking, and scheduled log pruning.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filamentphp",
+        "filament-plugin",
+        "activity-log",
+        "audit-log",
+        "logging"
+    ],
+    "homepage": "https://github.com/gordeevpro/filament-activity-log",
+    "type": "library",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "Gordeev.Pro",
+            "email": "hello@gordeev.pro",
+            "homepage": "https://gordeev.pro",
+            "role": "Top-Tier Laravel, Livewire & Filament Engineering & Design Studio"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gordeevpro/filament-activity-log/issues",
+        "source": "https://github.com/gordeevpro/filament-activity-log"
+    },
+    "funding": [
+        {
+            "type": "custom",
+            "url": "https://boosty.to/gordeevpro"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0|^13.0",
+        "filament/filament": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GordeevPro\\FilamentActivityLog\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GordeevPro\\FilamentActivityLog\\ActivityLogServiceProvider"
+            ]
+        }
+    }
+}
